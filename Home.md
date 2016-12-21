@@ -1,1 +1,2 @@
-Welcome to the F1tenth-Caffe wiki!
+Welcome to the F1tenth-Caffe Homepage.
+
